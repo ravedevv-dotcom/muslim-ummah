@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f172a;
+  --color-accent: #fbbf24;
+  --color-background: var(--background);
+}
+
+:root {
+  --background: #f8fafc;
+}
+
+.dark {
+  --background: #020617;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-primary transition-colors duration-300;
+  }
+}
+
+.islamic-pattern {
+  background-image: url("https://www.transparenttextures.com/patterns/arabesque.png");
+}
